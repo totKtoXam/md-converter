@@ -1,0 +1,8 @@
+# Hello MarkItDown Test
+
+This is a test file for MarkItDown drag-and-drop converter.
+
+## Features
+- Drag and Drop support
+- Automatic Markdown generation
+- Portable EXE package
